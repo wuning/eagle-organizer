@@ -17,7 +17,7 @@
 
 ![Eagle Organizer demo](docs/demo.zh-TW.gif)
 
-*(真實的 Eagle 素材庫：417 張 Logo 裡混著一張叫 `image00.png` 的人物插畫。Claude 先看懂圖、決定它該放哪，拿不準的地方先列出來問你，等你回覆才動手。影片裡 Claude Code 的文字照實際對話重排，方便閱讀。)*
+*(真實的 Eagle 素材庫，示範情境：我把一張叫 `image00.png` 的人物插畫丟進 Logo 資料夾。Claude 先看懂圖、判斷它該去「插畫人物」，拿不準的地方先列出來問我，等我回覆才動手。這次我沒有逐題回答，只回覆 Eagle 已關閉，它就照暫定方案執行。影片裡 Claude Code 的文字照實際對話重排，方便閱讀。)*
 
 ## 什麼時候用這個 —— 什麼時候該用 Eagle 官方 AI
 

@@ -18,7 +18,7 @@ fill in your own taxonomy in `config.json`.
 
 ![Eagle Organizer demo](docs/demo.gif)
 
-*(From a real Eagle library: the Logo folder holds 417 items, and one of them is a character illustration named `image00.png`. Claude reads the image, decides where it belongs, lists what it is unsure of as questions, and changes nothing until you reply. The Claude Code text is re-set from the recorded session and translated for readability.)*
+*(A real Eagle library, staged as a test: I drop a character illustration named `image00.png` into the Logo folder. Claude reads the image, decides it should go to the character illustration folder, lists what it is unsure of as questions, and changes nothing until I reply. This time I did not answer each question. I only replied that Eagle was closed, and it ran with its provisional plan. The Claude Code text is re-set from the recorded session and translated for readability.)*
 
 ## When to use this — and when to use Eagle's official AI instead
 

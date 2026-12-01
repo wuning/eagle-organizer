@@ -32,6 +32,8 @@ patterns — the *same kind of thing always uses the same pattern*:
 | Your own work | `work-{yyyymm}-{project}` | `work-202607-projectX` |
 | Non-UI images (illustration, logo, poster) | `{type}-{subject}-{trait}` | `illustration-retro-girl-profile-warm-yellow` |
 
+Non-UI images always use the last pattern. Let the tags carry the usage.
+
 The point isn't pretty formatting. It's that six months later you don't have to remember the
 filename — only what you were thinking.
 
@@ -48,7 +50,7 @@ style axes, each with a number prefix so the axes always sort the same way. That
 shows tags like `03-用途-靈感參考` (usage: inspiration) and `04-類型-插畫` (type: illustration).
 Add an axis only if you will really filter by it.
 
-One discipline I never break: **if you're unsure of the product / source, leave it untagged.** A
+One discipline I care about: **if you're unsure of the product / source, leave it untagged.** A
 wrong tag is worse than no tag — it lies to future-you.
 
 The demo has a live example. The AI could only guess the source of that image, so it did not just
@@ -66,8 +68,8 @@ is *"what kind of screen is this,"* not *"which app is it from."* Number them so
 
 This rule is about UI screenshots. Images that are not UI (logos, illustrations, posters) live in
 their own area, filed by what kind of image they are, for example `Logo` or `插畫人物` (character
-illustration). The character illustration in the demo was sitting in the Logo folder, and this rule
-decided where it should go.
+illustration). In the demo I dropped a character illustration into the Logo folder on purpose, as a test,
+and this rule decided where it should go.
 
 ## Two judgments no generic tool will make
 
@@ -95,7 +97,7 @@ Naming (same kind of thing → same pattern):
 - my work:     work-{yyyymm}-{project}
 - non-UI image: {type}-{subject}-{trait}
 
-Tags — use only these axes; if the product/source is uncertain, leave it untagged:
+Tags — start with these axes (ask me before adding one); if the product/source is uncertain, do not tag it, list it as a question for me:
 - usage:    reference | competitor-research | design-resource | inspiration | work-screenshot
 - type:     screenshot | animation | illustration | icon | vector | logo | banner | dataviz | flow
 - platform: app | web | webapp
