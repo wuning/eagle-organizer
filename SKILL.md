@@ -62,12 +62,15 @@ Templates live in `config.json → naming`. Defaults:
 | Inspiration | `inspiration-{feature}-{trait}` | `inspiration-onboarding-gradient-motion` |
 | Design resource | `resource-{type}-{name}-{source}` | `resource-illustration-brooklyn-streamline` |
 | Own work | `work-{yyyymm}-{project}` | `work-2406-redesign` |
+| Non-UI image (illustration, logo, poster) | `{type}-{subject}-{trait}` | `illustration-retro-girl-profile-warm-yellow` |
+
+Non-UI images always use the last template; record their usage in tags, not in the name.
 
 ## Tags
 
 Tags follow a `group-value` shape and live in `config.json → tags`. Example groups: `usage`,
 `type`, `platform`. Only add a product/source tag when you can confirm the source; when unsure,
-leave it off.
+leave it off and list it as a question for the user.
 
 ## Folder classification
 

@@ -16,6 +16,7 @@
     "competitor": "competitor-{feature}-{product}-{detail}",
     "inspiration": "inspiration-{feature}-{trait}",
     "resource": "resource-{type}-{name}-{source}",
-    "work": "work-{yyyymm}-{project}"
+    "work": "work-{yyyymm}-{project}",
+    "non_ui_image": "{type}-{subject}-{trait}"
   }
 }
