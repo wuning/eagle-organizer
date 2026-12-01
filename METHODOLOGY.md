@@ -30,9 +30,10 @@ patterns — the *same kind of thing always uses the same pattern*:
 | Inspiration | `inspiration-{feature}-{trait}` | `inspiration-onboarding-gradient-motion` |
 | Resource | `resource-{type}-{name}-{source}` | `resource-icon-weather-set-figma` |
 | Your own work | `work-{yyyymm}-{project}` | `work-202607-projectX` |
-| Non-UI images (illustration, logo, poster) | `{type}-{subject}-{trait}` | `illustration-retro-girl-profile-warm-yellow` |
+| A single non-UI image (illustration, logo, poster) | `{type}-{subject}-{trait}` | `illustration-retro-girl-profile-warm-yellow` |
 
-Non-UI images always use the last pattern. Let the tags carry the usage.
+A single non-UI image always uses the last pattern, and the tags carry its usage. A reusable asset
+pack (an icon set, an illustration kit) still uses the resource pattern.
 
 The point isn't pretty formatting. It's that six months later you don't have to remember the
 filename — only what you were thinking.
@@ -57,7 +58,8 @@ The demo has a live example. The AI could only guess the source of that image, s
 tag it and move on. It listed the guess as a question for me. In the workflow, this discipline
 becomes: when unsure, ask first. (That time I let it run without answering, which means I accepted
 its provisional `02-來源-網路圖片`, "source: web image". By the strict rule, that tag should have
-stayed empty.)
+stayed empty. And that image was in fact one I generated with AI myself, so the guess was wrong.
+That is exactly how a wrong tag lies to future-you.)
 
 ### 3. Folders by screen function, not by product
 
@@ -95,7 +97,7 @@ Naming (same kind of thing → same pattern):
 - inspiration: inspiration-{feature}-{trait}
 - resource:    resource-{type}-{name}-{source}
 - my work:     work-{yyyymm}-{project}
-- non-UI image: {type}-{subject}-{trait} (non-UI images always use this pattern; record usage in tags)
+- single non-UI image: {type}-{subject}-{trait} (always use this pattern; record usage in tags; reusable asset packs still use the resource pattern)
 
 Tags: start with these axes (ask me before adding one); if the product/source is uncertain, do not tag it, list it as a question for me:
 - usage:    reference | competitor-research | design-resource | inspiration | work-screenshot

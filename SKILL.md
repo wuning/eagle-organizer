@@ -60,11 +60,12 @@ Templates live in `config.json → naming`. Defaults:
 |------|----------|---------|
 | Competitor screenshot | `competitor-{feature}-{product}-{detail}` | `competitor-deposit-acme-usdc` |
 | Inspiration | `inspiration-{feature}-{trait}` | `inspiration-onboarding-gradient-motion` |
-| Design resource | `resource-{type}-{name}-{source}` | `resource-illustration-brooklyn-streamline` |
+| Design resource (reusable asset pack) | `resource-{type}-{name}-{source}` | `resource-illustration-brooklyn-streamline` |
 | Own work | `work-{yyyymm}-{project}` | `work-2406-redesign` |
-| Non-UI image (illustration, logo, poster) | `{type}-{subject}-{trait}` | `illustration-retro-girl-profile-warm-yellow` |
+| A single non-UI image (illustration, logo, poster) | `{type}-{subject}-{trait}` | `illustration-retro-girl-profile-warm-yellow` |
 
-Non-UI images always use the last template; record their usage in tags, not in the name.
+A single non-UI image always uses the last template; record its usage in tags, not in the name.
+A reusable asset pack (an icon set, an illustration kit) still uses the resource template.
 
 ## Tags
 
