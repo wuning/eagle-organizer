@@ -51,6 +51,12 @@ Add an axis only if you will really filter by it.
 One discipline I never break: **if you're unsure of the product / source, leave it untagged.** A
 wrong tag is worse than no tag — it lies to future-you.
 
+The demo has a live example. The AI could only guess the source of that image, so it did not just
+tag it and move on. It listed the guess as a question for me. In the workflow, this discipline
+becomes: when unsure, ask first. (That time I let it run without answering, which means I accepted
+its provisional `02-來源-網路圖片`, "source: web image". By the strict rule, that tag should have
+stayed empty.)
+
 ### 3. Folders by screen function, not by product
 
 Dashboard, form, list, modal, empty state, error page… The axis a UI designer actually reaches for
@@ -60,8 +66,8 @@ is *"what kind of screen is this,"* not *"which app is it from."* Number them so
 
 This rule is about UI screenshots. Images that are not UI (logos, illustrations, posters) live in
 their own area, filed by what kind of image they are, for example `Logo` or `插畫人物` (character
-illustration). The character illustration in the demo was sitting in the Logo folder, and this is
-the rule that caught it.
+illustration). The character illustration in the demo was sitting in the Logo folder, and this rule
+decided where it should go.
 
 ## Two judgments no generic tool will make
 
