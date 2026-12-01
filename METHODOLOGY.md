@@ -30,6 +30,7 @@ patterns — the *same kind of thing always uses the same pattern*:
 | Inspiration | `inspiration-{feature}-{trait}` | `inspiration-onboarding-gradient-motion` |
 | Resource | `resource-{type}-{name}-{source}` | `resource-icon-weather-set-figma` |
 | Your own work | `work-{yyyymm}-{project}` | `work-202607-projectX` |
+| Non-UI images (illustration, logo, poster) | `{type}-{subject}-{trait}` | `illustration-retro-girl-profile-warm-yellow` |
 
 The point isn't pretty formatting. It's that six months later you don't have to remember the
 filename — only what you were thinking.
@@ -42,6 +43,11 @@ More tags ≠ better. Fix a few axes and stay inside them:
 - **type** — `screenshot` · `animation` · `illustration` · `icon` · `vector` · `logo` · `banner` · `dataviz` · `flow`
 - **platform** — `app` · `web` · `webapp`
 
+These three axes are the starter set. My own library is in Chinese and adds source, subject and
+style axes, each with a number prefix so the axes always sort the same way. That is why the demo
+shows tags like `03-用途-靈感參考` (usage: inspiration) and `04-類型-插畫` (type: illustration).
+Add an axis only if you will really filter by it.
+
 One discipline I never break: **if you're unsure of the product / source, leave it untagged.** A
 wrong tag is worse than no tag — it lies to future-you.
 
@@ -51,6 +57,11 @@ Dashboard, form, list, modal, empty state, error page… The axis a UI designer 
 is *"what kind of screen is this,"* not *"which app is it from."* Number them so they sort:
 
 `05-Dashboard` · `07-List-Feed` · `09-Form` · …
+
+This rule is about UI screenshots. Images that are not UI (logos, illustrations, posters) live in
+their own area, filed by what kind of image they are, for example `Logo` or `插畫人物` (character
+illustration). The character illustration in the demo was sitting in the Logo folder, and this is
+the rule that caught it.
 
 ## Two judgments no generic tool will make
 
@@ -76,6 +87,7 @@ Naming (same kind of thing → same pattern):
 - inspiration: inspiration-{feature}-{trait}
 - resource:    resource-{type}-{name}-{source}
 - my work:     work-{yyyymm}-{project}
+- non-UI image: {type}-{subject}-{trait}
 
 Tags — use only these axes; if the product/source is uncertain, leave it untagged:
 - usage:    reference | competitor-research | design-resource | inspiration | work-screenshot
@@ -83,6 +95,7 @@ Tags — use only these axes; if the product/source is uncertain, leave it untag
 - platform: app | web | webapp
 
 Folders — by SCREEN FUNCTION, not by product (dashboard, form, list, modal, empty state, error…).
+Images that are not UI (logo, illustration, poster) go in their own area, filed by image type.
 Special rules:
 - A flow / screen recording is filed under its STARTING SCREEN's feature, never under "animation."
 - Any folder over 20 items: propose themed subfolders of 5–25 items each.

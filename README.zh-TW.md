@@ -17,7 +17,7 @@
 
 ![Eagle Organizer demo](docs/demo.zh-TW.gif)
 
-*(真實 Eagle 素材庫的整理前後：亂碼檔名（`image00.png`）變成看得懂的命名並歸入資料夾。Claude 提出方案，你檢查後再套用。)*
+*(真實的 Eagle 素材庫：417 張 Logo 裡混著一張叫 `image00.png` 的人物插畫。Claude 先看懂圖、決定它該放哪，拿不準的地方先問你，你確認後才套用。影片裡 Claude Code 的文字照實際對話重排，方便閱讀。)*
 
 ## 什麼時候用這個 —— 什麼時候該用 Eagle 官方 AI
 
