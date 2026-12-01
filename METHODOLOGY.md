@@ -95,7 +95,7 @@ Naming (same kind of thing → same pattern):
 - inspiration: inspiration-{feature}-{trait}
 - resource:    resource-{type}-{name}-{source}
 - my work:     work-{yyyymm}-{project}
-- non-UI image: {type}-{subject}-{trait}
+- non-UI image: {type}-{subject}-{trait} (non-UI images always use this pattern; record usage in tags)
 
 Tags: start with these axes (ask me before adding one); if the product/source is uncertain, do not tag it, list it as a question for me:
 - usage:    reference | competitor-research | design-resource | inspiration | work-screenshot
