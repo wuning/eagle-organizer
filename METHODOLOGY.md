@@ -97,7 +97,7 @@ Naming (same kind of thing → same pattern):
 - my work:     work-{yyyymm}-{project}
 - non-UI image: {type}-{subject}-{trait}
 
-Tags — start with these axes (ask me before adding one); if the product/source is uncertain, do not tag it, list it as a question for me:
+Tags: start with these axes (ask me before adding one); if the product/source is uncertain, do not tag it, list it as a question for me:
 - usage:    reference | competitor-research | design-resource | inspiration | work-screenshot
 - type:     screenshot | animation | illustration | icon | vector | logo | banner | dataviz | flow
 - platform: app | web | webapp
